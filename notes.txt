@@ -1,0 +1,10 @@
+python -m venv myvenv           -   Creating virual environment
+myvenv\Script\activate          -   Activeate virual environment
+pip install Django              -   Install Django library
+python manage.py makemigrations -   Converting model to table
+python manage.py migrate        -   Creating table to sqlite3
+python manage.py createsuperuser    -   Creating admin user
+    Give username is    =   admin
+    password is         =   admin
+    bypass              =   y
+python manage.py runserver
